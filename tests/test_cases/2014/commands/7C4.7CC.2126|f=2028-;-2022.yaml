@@ -4,5 +4,5 @@ test_cases:
     PRIUS_ECT: 40.15
   response: 7CC0361266F
 - expected_values:
-    PRIUS_ECT: 79.35
-  response: 7CC036126DF
+    PRIUS_ECT: 90.55
+  response: 7CC036126FF

@@ -2,8 +2,8 @@ command_id: 7E0.7E8.2106
 test_cases:
 - expected_values:
     PRIUS_MIL: 0
-    PRIUS_NUMBER_OF_EMISSION_DTC: 105
-  response: '7E803610669'
+    PRIUS_NUMBER_OF_EMISSION_DTC: 101
+  response: '7E803610665'
 - expected_values:
     PRIUS_MIL: 1
     PRIUS_NUMBER_OF_EMISSION_DTC: 26

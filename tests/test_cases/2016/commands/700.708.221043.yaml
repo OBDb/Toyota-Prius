@@ -6,5 +6,9 @@ test_cases:
   response: '708056210430000'
 - expected_values:
     PRIUS_EWP_RPM: 4825
+    PRIUS_EWP_TARGET_VSS: 4800
+  response: 70805621043C0C1
+- expected_values:
+    PRIUS_EWP_RPM: 4825
     PRIUS_EWP_TARGET_VSS: 4825
   response: 70805621043C1C1

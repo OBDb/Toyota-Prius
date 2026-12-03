@@ -59625,8 +59625,8 @@ test_cases:
     7EE03410F4C
     7E803410F4C
 - expected_values:
-    PRIUS_VSS_V2: 110
-  response: 7DA04621F0D6E
+    PRIUS_VSS_V2: 122
+  response: 7DA04621F0D7A
 - expected_values:
     PRIUS_VSS_V2: 23
   response: |-

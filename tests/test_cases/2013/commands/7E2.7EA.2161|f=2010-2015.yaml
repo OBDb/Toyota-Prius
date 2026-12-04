@@ -1,0 +1,29 @@
+command_id: 7E2.7EA.2161|f=2010-2015
+test_cases:
+- expected_values:
+    PRIUS_MG1_T: 36
+  response: 7EA0761614C414D7BFD
+- expected_values:
+    PRIUS_MG1_T: 36
+  response: 7EA0761614C414D7C37
+- expected_values:
+    PRIUS_MG1_T: 36
+  response: 7EA0761614C414D7F18
+- expected_values:
+    PRIUS_MG1_T: 36
+  response: 7EA0761614C414D8000
+- expected_values:
+    PRIUS_MG1_T: 36
+  response: 7EA0761614C414D8921
+- expected_values:
+    PRIUS_MG1_T: 37
+  response: 7EA0761614D414D7E6E
+- expected_values:
+    PRIUS_MG1_T: 37
+  response: 7EA0761614D414D8000
+- expected_values:
+    PRIUS_MG1_T: 37
+  response: 7EA0761614D414D8FE1
+- expected_values:
+    PRIUS_MG1_T: 38
+  response: 7EA0761614E414E8000

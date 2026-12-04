@@ -1,0 +1,14 @@
+command_id: 7E2.7EA.217D|f=2010-2015
+test_cases:
+- expected_values:
+    PRIUS_AC_POWER: 0
+  response: 7EA05617D000000
+- expected_values:
+    PRIUS_AC_POWER: 0
+  response: 7EA05617D3F0000
+- expected_values:
+    PRIUS_AC_POWER: 0
+  response: 7EA05617D4C0000
+- expected_values:
+    PRIUS_AC_POWER: 0
+  response: 7EA05617D6E0500

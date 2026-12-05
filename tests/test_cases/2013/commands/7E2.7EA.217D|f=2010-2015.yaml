@@ -5,10 +5,22 @@ test_cases:
   response: 7EA05617D000000
 - expected_values:
     PRIUS_AC_POWER: 0
+  response: 7EA05617D390000
+- expected_values:
+    PRIUS_AC_POWER: 0
   response: 7EA05617D3F0000
 - expected_values:
     PRIUS_AC_POWER: 0
   response: 7EA05617D4C0000
+- expected_values:
+    PRIUS_AC_POWER: 0
+  response: 7EA05617D5A0000
+- expected_values:
+    PRIUS_AC_POWER: 0
+  response: 7EA05617D620000
+- expected_values:
+    PRIUS_AC_POWER: 0
+  response: 7EA05617D640000
 - expected_values:
     PRIUS_AC_POWER: 0
   response: 7EA05617D6E0500

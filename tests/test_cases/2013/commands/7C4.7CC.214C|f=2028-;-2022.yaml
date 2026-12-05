@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     PRIUS_EVAP_TARGET_T: 3.72
   response: 7CC04614C8174
+- expected_values:
+    PRIUS_EVAP_TARGET_T: 11
+  response: 7CC04614C844C

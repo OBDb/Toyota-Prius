@@ -10,6 +10,12 @@ test_cases:
     PRIUS_MG1_T: 22
   response: 7EA0761613E3D3E8000
 - expected_values:
+    PRIUS_MG1_T: 34
+  response: 7EA0761614A484A8000
+- expected_values:
+    PRIUS_MG1_T: 35
+  response: 7EA0761614B484B7703
+- expected_values:
     PRIUS_MG1_T: 36
   response: 7EA0761614C414D7BFD
 - expected_values:

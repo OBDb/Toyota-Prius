@@ -3,3 +3,21 @@ test_cases:
 - expected_values:
     PRIUS_HVBAT_FAN_PCT: 0
   response: 7EA04618E0080
+- expected_values:
+    PRIUS_HVBAT_FAN_PCT: 35.5
+  response: 7EA04618E4780
+- expected_values:
+    PRIUS_HVBAT_FAN_PCT: 36
+  response: 7EA04618E4880
+- expected_values:
+    PRIUS_HVBAT_FAN_PCT: 36.5
+  response: 7EA04618E4980
+- expected_values:
+    PRIUS_HVBAT_FAN_PCT: 38
+  response: 7EA04618E4C80
+- expected_values:
+    PRIUS_HVBAT_FAN_PCT: 38.5
+  response: 7EA04618E4D80
+- expected_values:
+    PRIUS_HVBAT_FAN_PCT: 40.5
+  response: 7EA04618E5180

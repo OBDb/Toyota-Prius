@@ -4,14 +4,14 @@ test_cases:
     PRIUS_INV_MG1_T: 23
   response: 7EA0661703F3D4200
 - expected_values:
+    PRIUS_INV_MG1_T: 27
+  response: 7EA06617043455600
+- expected_values:
     PRIUS_INV_MG1_T: 28
   response: 7EA066170443E5900
 - expected_values:
     PRIUS_INV_MG1_T: 28
   response: 7EA066170443E5980
 - expected_values:
-    PRIUS_INV_MG1_T: 28
-  response: 7EA06617044445480
-- expected_values:
-    PRIUS_INV_MG1_T: 42
-  response: 7EA066170523E5900
+    PRIUS_INV_MG1_T: 44
+  response: 7EA06617054455600

@@ -1,6 +1,9 @@
 command_id: 7C4.7CC.2121|f=2028-;-2022
 test_cases:
 - expected_values:
+    PRIUS_CABIN_T: 20
+  response: 7CC0361216A
+- expected_values:
     PRIUS_CABIN_T: 25.75
   response: 7CC03612181
 - expected_values:

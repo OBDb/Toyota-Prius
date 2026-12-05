@@ -7,5 +7,8 @@ test_cases:
     PRIUS_INV_MG2_T: 28
   response: 7EA066171443E5500
 - expected_values:
+    PRIUS_INV_MG2_T: 29
+  response: 7EA06617145445100
+- expected_values:
     PRIUS_INV_MG2_T: 35
   response: 7EA0661714B3E5500

@@ -31,17 +31,17 @@ test_cases:
     7DA100C6210A17F117F
     7DA216F02007F770400
 - expected_values:
+    PRIUS_RPM: -175
+    PRIUS_TQ: -0.125
+  response: |-
+    7DA100C6210A17F5180
+    7DA210002007FFF0000
+- expected_values:
     PRIUS_RPM: -40
     PRIUS_TQ: -32.75
   response: |-
     7DA100C6210A17FD87E
     7DA21F702007EFA0400
-- expected_values:
-    PRIUS_RPM: -26
-    PRIUS_TQ: -2
-  response: |-
-    7DA100C6210A17FE67F
-    7DA21F602007FF00400
 - expected_values:
     PRIUS_RPM: -21
     PRIUS_TQ: 0
@@ -49,17 +49,11 @@ test_cases:
     7DA100C6210A17FEB80
     7DA210A020080000400
 - expected_values:
-    PRIUS_RPM: -3
-    PRIUS_TQ: 0
-  response: |-
-    7DA100C6210A17FFD80
-    7DA2100020080000000
-- expected_values:
     PRIUS_RPM: -1
-    PRIUS_TQ: -5.5
+    PRIUS_TQ: -25.375
   response: |-
     7DA100C6210A17FFF7F
-    7DA21CD02007FD40400
+    7DA212602007F350400
 - expected_values:
     PRIUS_RPM: 0
     PRIUS_TQ: -28.875

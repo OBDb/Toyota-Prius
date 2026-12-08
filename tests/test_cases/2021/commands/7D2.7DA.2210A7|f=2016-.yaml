@@ -1,0 +1,18 @@
+command_id: 7D2.7DA.2210A7|f=2016-
+test_cases:
+- expected_values:
+    PRIUS_BOOSTING_CONV_T_HI: 28
+    PRIUS_BOOSTING_CONV_T_LO: 28
+  response: 7DA076210A744444668
+- expected_values:
+    PRIUS_BOOSTING_CONV_T_HI: 31
+    PRIUS_BOOSTING_CONV_T_LO: 50
+  response: 7DA076210A7475A4676
+- expected_values:
+    PRIUS_BOOSTING_CONV_T_HI: 51
+    PRIUS_BOOSTING_CONV_T_LO: 30
+  response: 7DA076210A75B46465B
+- expected_values:
+    PRIUS_BOOSTING_CONV_T_HI: 53
+    PRIUS_BOOSTING_CONV_T_LO: 32
+  response: 7DA076210A75D48466A

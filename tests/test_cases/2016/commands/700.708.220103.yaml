@@ -29,6 +29,10 @@ test_cases:
     PRIUS_ENG_ODO_UNIT: KM
   response: 7080762010301029FBD
 - expected_values:
+    PRIUS_ENG_ODO_RAW: 175420
+    PRIUS_ENG_ODO_UNIT: KM
+  response: 708076201030102AD3C
+- expected_values:
     PRIUS_ENG_ODO_RAW: 199704
     PRIUS_ENG_ODO_UNIT: KM
   response: 7080762010301030C18

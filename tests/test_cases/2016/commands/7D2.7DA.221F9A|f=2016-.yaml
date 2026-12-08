@@ -13,6 +13,12 @@ test_cases:
     7DA1009621F9A070031
     7DA21C0820600000000
 - expected_values:
+    PRIUS_HVBAT_C: -3234.8
+    PRIUS_HVBAT_V: 200
+  response: |-
+    7DA1009621F9A070032
+    7DA210081A400000000
+- expected_values:
     PRIUS_HVBAT_C: -3241.7
     PRIUS_HVBAT_V: 202
   response: |-
@@ -24,12 +30,6 @@ test_cases:
   response: |-
     7DA1009621F9A070033
     7DA2140807000000000
-- expected_values:
-    PRIUS_HVBAT_C: -3261.7
-    PRIUS_HVBAT_V: 208
-  response: |-
-    7DA1009621F9A070034
-    7DA2100809700000000
 - expected_values:
     PRIUS_HVBAT_C: 3269.5
     PRIUS_HVBAT_V: 210

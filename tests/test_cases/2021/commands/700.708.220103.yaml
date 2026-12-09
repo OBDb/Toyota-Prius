@@ -1,0 +1,10 @@
+command_id: 700.708.220103
+test_cases:
+- expected_values:
+    PRIUS_ENG_ODO_RAW: 66203
+    PRIUS_ENG_ODO_UNIT: MI
+  response: 708076201030201029B
+- expected_values:
+    PRIUS_ENG_ODO_RAW: 66230
+    PRIUS_ENG_ODO_UNIT: MI
+  response: 70807620103020102B6

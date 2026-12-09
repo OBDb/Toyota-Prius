@@ -1,0 +1,14 @@
+command_id: 747.74F.221802|f=2017-
+test_cases:
+- expected_values:
+    PRIUS_HYBRID_BAT_1_FAN_747: 0
+  response: 74F0762180200000000
+- expected_values:
+    PRIUS_HYBRID_BAT_1_FAN_747: 8
+  response: 74F0762180245041032
+- expected_values:
+    PRIUS_HYBRID_BAT_1_FAN_747: 116.5
+  response: 74F076218027E07E901
+- expected_values:
+    PRIUS_HYBRID_BAT_1_FAN_747: 43.5
+  response: 74F0762180284085701

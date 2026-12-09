@@ -1,0 +1,14 @@
+command_id: 7D2.7DA.221040|f=2016-
+test_cases:
+- expected_values:
+    PRIUS_TRANSAXLE_OIL_T: 57
+  response: 7DA06621040A33061
+- expected_values:
+    PRIUS_TRANSAXLE_OIL_T: 55
+  response: 7DA06621040A4F05F
+- expected_values:
+    PRIUS_TRANSAXLE_OIL_T: 54
+  response: 7DA06621040A7005E
+- expected_values:
+    PRIUS_TRANSAXLE_OIL_T: 40
+  response: 7DA06621040B75050

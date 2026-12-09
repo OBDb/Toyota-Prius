@@ -1,0 +1,22 @@
+command_id: 7B0.7B8.2106|f=-2022
+test_cases:
+- expected_values:
+    PRIUS_YAW_1: -21
+    PRIUS_YAW_2: -21
+  response: 7B80661066B6B7772
+- expected_values:
+    PRIUS_YAW_1: -3
+    PRIUS_YAW_2: -3
+  response: 7B80661067D7D6ED5
+- expected_values:
+    PRIUS_YAW_1: 0
+    PRIUS_YAW_2: 0
+  response: 7B8066106808073FD
+- expected_values:
+    PRIUS_YAW_1: 0
+    PRIUS_YAW_2: 0
+  response: 7B806610680808000
+- expected_values:
+    PRIUS_YAW_1: 15
+    PRIUS_YAW_2: 15
+  response: 7B80661068F8F6F7A

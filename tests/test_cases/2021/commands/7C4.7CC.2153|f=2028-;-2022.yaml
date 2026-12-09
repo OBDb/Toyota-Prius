@@ -1,0 +1,8 @@
+command_id: 7C4.7CC.2153|f=2028-;-2022
+test_cases:
+- expected_values:
+    PRIUS_REGULATOR_P: 705.41
+  response: 7CC0361534F
+- expected_values:
+    PRIUS_REGULATOR_P: 896.64
+  response: 7CC0361535C

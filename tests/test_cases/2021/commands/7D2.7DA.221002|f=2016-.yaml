@@ -1,0 +1,14 @@
+command_id: 7D2.7DA.221002|f=2016-
+test_cases:
+- expected_values:
+    PRIUS_AUX_BAT_V: 12.7124
+  response: 7DA0562100228B4
+- expected_values:
+    PRIUS_AUX_BAT_V: 12.80024
+  response: 7DA0562100228FC
+- expected_values:
+    PRIUS_AUX_BAT_V: 12.80512
+  response: 7DA056210022900
+- expected_values:
+    PRIUS_AUX_BAT_V: 13.77624
+  response: 7DA056210022C1C

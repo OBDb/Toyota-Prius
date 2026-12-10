@@ -1,14 +1,14 @@
 command_id: 700.708.221002
 test_cases:
 - expected_values:
-    PRIUS_12V_V_700: 12.61716
-  response: '708056210022860'
+    PRIUS_12V_V_700: 12.55368
+  response: 70805621002282C
 - expected_values:
-    PRIUS_12V_V_700: 12.8027
-  response: 7080562100228F8
+    PRIUS_12V_V_700: 12.80758
+  response: 7080562100228FC
 - expected_values:
     PRIUS_12V_V_700: 12.81247
   response: '708056210022900'
 - expected_values:
-    PRIUS_12V_V_700: 13.77438
-  response: 708056210022C14
+    PRIUS_12V_V_700: 14.082
+  response: 708056210022D10

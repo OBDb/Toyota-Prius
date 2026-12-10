@@ -1,9 +1,9 @@
 command_id: 747.74F.220103|fc=1,f=2017-
 test_cases:
 - expected_values:
-    PRIUS_ODO_V6_RAW: 109868
+    PRIUS_ODO_V6_RAW: 66257
     PRIUS_ODO_V6_UNIT: MI
-  response: 74F076201030201AD2C
+  response: 74F07620103020102D1
 - expected_values:
     PRIUS_ODO_V6_RAW: 110335
     PRIUS_ODO_V6_UNIT: MI

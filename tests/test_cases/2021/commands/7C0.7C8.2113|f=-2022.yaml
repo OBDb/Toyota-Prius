@@ -4,5 +4,5 @@ test_cases:
     PRIUS_BAT_V: 12.7
   response: 7C80361137F
 - expected_values:
-    PRIUS_BAT_V: 14.3
-  response: 7C80361138F
+    PRIUS_BAT_V: 14.4
+  response: 7C803611390

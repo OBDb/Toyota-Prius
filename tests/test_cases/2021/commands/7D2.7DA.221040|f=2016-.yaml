@@ -10,5 +10,8 @@ test_cases:
     PRIUS_TRANSAXLE_OIL_T: 54
   response: 7DA06621040A7005E
 - expected_values:
-    PRIUS_TRANSAXLE_OIL_T: 40
-  response: 7DA06621040B75050
+    PRIUS_TRANSAXLE_OIL_T: 31
+  response: 7DA06621040C22047
+- expected_values:
+    PRIUS_TRANSAXLE_OIL_T: 30
+  response: 7DA06621040C23046

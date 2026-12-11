@@ -1,8 +1,8 @@
 command_id: 7D2.7DA.2215F8|f=2016-
 test_cases:
 - expected_values:
-    PRIUS_12V_T: 22.9
-  response: 7DA056215F80275
+    PRIUS_12V_T: 16.9
+  response: 7DA056215F80239
 - expected_values:
     PRIUS_12V_T: 35.9
   response: 7DA056215F802F7

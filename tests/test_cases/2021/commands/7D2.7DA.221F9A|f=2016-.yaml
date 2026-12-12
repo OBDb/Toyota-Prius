@@ -42,3 +42,10 @@ test_cases:
   response: |-
     7DA1009621F9A0E0038
     7DA2100FBA600000000
+- expected_values:
+    PRIUS_HVBAT_C: -25.4
+    PRIUS_HVBAT_V: 203
+  response: |-
+    7ED04410C1900
+    7DA1009621F9A0E0032
+    7DA21C0FF0200000000

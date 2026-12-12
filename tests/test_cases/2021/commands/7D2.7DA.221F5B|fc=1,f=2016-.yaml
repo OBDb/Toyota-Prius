@@ -6,3 +6,23 @@ test_cases:
 - expected_values:
     PRIUS_SOC: 76.86275
   response: 7DA04621F5BC4
+- expected_values:
+    PRIUS_SOC: 55.29412
+  response: |-
+    7EB04410C1380
+    7DA04621F5B8D
+- expected_values:
+    PRIUS_SOC: 33.33333
+  response: |-
+    7ED04410C0000
+    7DA04621F5B55
+- expected_values:
+    PRIUS_SOC: 38.82353
+  response: |-
+    7ED04410C0000
+    7DA04621F5B63
+- expected_values:
+    PRIUS_SOC: 43.52941
+  response: |-
+    7EE04410C1D80
+    7DA04621F5B6F

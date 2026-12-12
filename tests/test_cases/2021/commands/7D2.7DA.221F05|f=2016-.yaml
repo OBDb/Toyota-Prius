@@ -1,8 +1,18 @@
 command_id: 7D2.7DA.221F05|f=2016-
 test_cases:
 - expected_values:
-    PRIUS_COOL_T: 26
-  response: 7DA04621F0542
+    PRIUS_COOL_T: 23
+  response: 7DA04621F053F
 - expected_values:
     PRIUS_COOL_T: 97
   response: 7DA04621F0589
+- expected_values:
+    PRIUS_COOL_T: 79
+  response: |-
+    7ED04410C0000
+    7DA04621F0577
+- expected_values:
+    PRIUS_COOL_T: 82
+  response: |-
+    7ED04410C0000
+    7DA04621F057A

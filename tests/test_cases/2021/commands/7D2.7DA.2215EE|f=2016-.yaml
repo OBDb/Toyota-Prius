@@ -11,7 +11,7 @@ test_cases:
   response: 7DA056215EE2900
 - expected_values:
     PRIUS_12V_V: 14.1641
-  response: 7DA056215EE2D0A
+  response: 7DA056215EE2D00
 - expected_values:
     PRIUS_12V_V: 12.90618
   response: |-

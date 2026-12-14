@@ -7,12 +7,22 @@ test_cases:
     PRIUS_COOL_T: 97
   response: 7DA04621F0589
 - expected_values:
+    PRIUS_COOL_T: 71
+  response: |-
+    7ED04410C0000
+    7DA04621F056F
+- expected_values:
     PRIUS_COOL_T: 79
   response: |-
     7ED04410C0000
     7DA04621F0577
 - expected_values:
-    PRIUS_COOL_T: 82
+    PRIUS_COOL_T: 70
   response: |-
-    7ED04410C0000
-    7DA04621F057A
+    7EE04410C0000
+    7DA04621F056E
+- expected_values:
+    PRIUS_COOL_T: 78
+  response: |-
+    7EE04410C0000
+    7DA04621F0576

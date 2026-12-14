@@ -6,3 +6,8 @@ test_cases:
 - expected_values:
     PRIUS_FLI_VOL: 10.56803
   response: 7C803612950
+- expected_values:
+    PRIUS_FLI_VOL: 10.30383
+  response: |-
+    7EE04410C1A80
+    7C80361294E

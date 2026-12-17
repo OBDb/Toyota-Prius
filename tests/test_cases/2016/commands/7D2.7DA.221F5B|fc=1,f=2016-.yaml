@@ -1,8 +1,8 @@
 command_id: 7D2.7DA.221F5B|fc=1,f=2016-
 test_cases:
 - expected_values:
-    PRIUS_SOC: 34.5098
-  response: 7DA04621F5B58
+    PRIUS_SOC: 32.54902
+  response: 7DA04621F5B53
 - expected_values:
     PRIUS_SOC: 79.21569
   response: 7DA04621F5BCA

@@ -13,6 +13,11 @@ test_cases:
     PRIUS_12V_C: 45.34543
   response: 7DA056215F7AE6F
 - expected_values:
+    PRIUS_12V_C: 13.69105
+  response: |-
+    7E803410400
+    7DA056215F78E05
+- expected_values:
     PRIUS_12V_C: 0.90799
   response: |-
     7E80341057F

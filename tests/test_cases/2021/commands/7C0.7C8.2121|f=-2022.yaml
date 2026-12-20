@@ -4,8 +4,8 @@ test_cases:
     PRIUS_VSS_7C0: 0
   response: 7C803612100
 - expected_values:
-    PRIUS_VSS_7C0: 104
-  response: 7C803612168
+    PRIUS_VSS_7C0: 112
+  response: 7C803612170
 - expected_values:
     PRIUS_VSS_7C0: 46
   response: |-

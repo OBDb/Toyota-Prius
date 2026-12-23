@@ -29,7 +29,7 @@ test_cases:
     PRIUS_STOP_SW1_MAIN: 0
     PRIUS_STOP_SW1_SUB: 0
     PRIUS_STOP_SW2_SUB: 0
-  response: 7EA0761D30000008007
+  response: 7EA0761D30000000007
 - expected_values:
     PRIUS_CANCEL: 0
     PRIUS_CRUISE: 0

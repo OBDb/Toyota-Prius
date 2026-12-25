@@ -12,19 +12,19 @@ test_cases:
 - expected_values:
     PRIUS_LAT_G: 0
     PRIUS_LNG_G: 0
+    PRIUS_STEER_ANGLE: 271.7
+    PRIUS_YAW_RATE: -13
+  response: |-
+    7B8100961470000738A
+    7B8219D000000000000
+- expected_values:
+    PRIUS_LAT_G: 0
+    PRIUS_LNG_G: 0
     PRIUS_STEER_ANGLE: -14.4
     PRIUS_YAW_RATE: -2
   response: |-
     7B81009614700007E7F
     7B82170000100000000
-- expected_values:
-    PRIUS_LAT_G: 0
-    PRIUS_LNG_G: 0
-    PRIUS_STEER_ANGLE: -5.6
-    PRIUS_YAW_RATE: -1
-  response: |-
-    7B81009614700007F7F
-    7B821C8000000000000
 - expected_values:
     PRIUS_LAT_G: 0
     PRIUS_LNG_G: 0

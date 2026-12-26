@@ -117,6 +117,7 @@ supported_commands_by_ecu:
   - 7DF.0106
   - 7DF.010C
   - 7DF.010D
+  - 7DF.010F
   - 7DF.0110
   - 7DF.0111
   - 7DF.011C
@@ -124,6 +125,7 @@ supported_commands_by_ecu:
   - 7DF.0121
   - 7DF.0124
   - 7DF.0131
+  - 7DF.0133
   - 7DF.0134
   - 7DF.0142
   - 7DF.0143
@@ -384,6 +386,7 @@ unsupported_commands_by_ecu:
   - 7E0.0106:SHRTFT1
   - 7E0.010C:RPM
   - 7E0.010D:VSS
+  - 7E0.010F:IAT
   - 7E0.0110:MAF
   - 7E0.011C:OBDSUP
   - 7E0.011F:RUNTM
@@ -391,6 +394,7 @@ unsupported_commands_by_ecu:
   - 7E0.0124:LAMBDA11_VOLT,O2S11_VOLT
   - 7E0.0130:WARM_UPS
   - 7E0.0131:CLR_DIST
+  - 7E0.0133:BARO
   - 7E0.0134:LAMBDA11_CURRENT,O2S11_CURRENT
   - 7E0.0142:VPWR
   - 7E0.0143:LOAD_ABS
@@ -461,11 +465,13 @@ unsupported_commands_by_ecu:
   - 7E2.7EA.0101
   - 7E2.7EA.0105
   - 7E2.7EA.010D
+  - 7E2.7EA.010F
   - 7E2.7EA.0111
   - 7E2.7EA.011F
   - 7E2.7EA.0121
   - 7E2.7EA.0130
   - 7E2.7EA.0131
+  - 7E2.7EA.0133
   - 7E2.7EA.0142
   - 7E2.7EA.0146
   - 7E2.7EA.014D
@@ -482,6 +488,7 @@ unsupported_commands_by_ecu:
   - 7E3.7EB.0121
   - 7E3.7EB.0130
   - 7E3.7EB.0131
+  - 7E3.7EB.0133
   - 7E3.7EB.0142
   - 7E3.7EB.0146
   - 7E3.7EB.014D
@@ -504,6 +511,7 @@ unsupported_commands_by_ecu:
   - 7E6.7EE.0101
   - 7E6.7EE.0105
   - 7E6.7EE.010D
+  - 7E6.7EE.010F
   - 7E6.7EE.011C
   - 7E6.7EE.011F
   - 7E6.7EE.0121

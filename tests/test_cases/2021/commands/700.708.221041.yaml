@@ -1,6 +1,10 @@
 command_id: 700.708.221041
 test_cases:
 - expected_values:
+    PRIUS_ECT_IGN: 10
+    PRIUS_ECT_INIT: 64.375
+  response: 7080562104150A7
+- expected_values:
     PRIUS_ECT_IGN: 48.75
     PRIUS_ECT_INIT: 48.125
   response: 708056210418E8D

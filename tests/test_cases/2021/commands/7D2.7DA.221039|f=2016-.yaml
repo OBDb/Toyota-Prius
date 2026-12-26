@@ -18,3 +18,6 @@ test_cases:
 - expected_values:
     PRIUS_FRONT_REAR_MOTOR_TQ: -29.434
   response: 7DA0762103920000D06
+- expected_values:
+    PRIUS_FRONT_REAR_MOTOR_TQ: -28.518
+  response: 7DA0762103927AE109A

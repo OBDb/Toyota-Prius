@@ -1,6 +1,12 @@
 command_id: 7D2.7DA.221F9A|f=2016-
 test_cases:
 - expected_values:
+    PRIUS_HVBAT_C: -3195.2
+    PRIUS_HVBAT_V: 182
+  response: |-
+    7DA1009621F9A07002D
+    7DA2180833000000000
+- expected_values:
     PRIUS_HVBAT_C: -3164.9
     PRIUS_HVBAT_V: 182
   response: |-
@@ -18,12 +24,6 @@ test_cases:
   response: |-
     7DA1009621F9A07002F
     7DA21C0849900000000
-- expected_values:
-    PRIUS_HVBAT_C: -3201.6
-    PRIUS_HVBAT_V: 193
-  response: |-
-    7DA1009621F9A070030
-    7DA214082F000000000
 - expected_values:
     PRIUS_HVBAT_C: -3275.4
     PRIUS_HVBAT_V: 202

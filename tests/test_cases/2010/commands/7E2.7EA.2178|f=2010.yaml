@@ -1,0 +1,21 @@
+# Synthetic decoder checks only. Vehicle support is unverified.
+command_id: 7E2.7EA.2178|f=2010
+test_cases:
+- expected_values:
+    PRIUS_MG1_INV_SHUTDOWN_BIT: 1
+    PRIUS_MG1_INV_FAIL_BIT: 0
+    PRIUS_MG2_INV_SHUTDOWN_BIT: 0
+    PRIUS_MG2_INV_FAIL_BIT: 1
+  response: 7EA0461788040
+- expected_values:
+    PRIUS_MG1_INV_SHUTDOWN_BIT: 0
+    PRIUS_MG1_INV_FAIL_BIT: 1
+    PRIUS_MG2_INV_SHUTDOWN_BIT: 1
+    PRIUS_MG2_INV_FAIL_BIT: 0
+  response: 7EA0461784080
+- expected_values:
+    PRIUS_MG1_INV_SHUTDOWN_BIT: 0
+    PRIUS_MG1_INV_FAIL_BIT: 0
+    PRIUS_MG2_INV_SHUTDOWN_BIT: 0
+    PRIUS_MG2_INV_FAIL_BIT: 0
+  response: 7EA0461780303

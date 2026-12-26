@@ -1,0 +1,15 @@
+# Synthetic decoder checks only. Vehicle support is unverified.
+command_id: 7E2.7EA.2179|f=2010
+test_cases:
+- expected_values:
+    PRIUS_DCDC_DUTY_G3: 0
+    PRIUS_PUMP_DUTY_RAW: 10
+    PRIUS_DCDC_SHUTDOWN_BIT: 1
+    PRIUS_DCDC_FAIL_BIT: 0
+  response: 7EA06617900000A80
+- expected_values:
+    PRIUS_DCDC_DUTY_G3: 99.97653
+    PRIUS_PUMP_DUTY_RAW: 160
+    PRIUS_DCDC_SHUTDOWN_BIT: 0
+    PRIUS_DCDC_FAIL_BIT: 1
+  response: 7EA0661794000A040

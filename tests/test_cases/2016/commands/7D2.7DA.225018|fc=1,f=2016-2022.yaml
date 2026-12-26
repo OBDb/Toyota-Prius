@@ -1,0 +1,17 @@
+# Synthetic decoder checks only. Vehicle support is unverified.
+command_id: 7D2.7DA.225018|fc=1,f=2016-2022
+test_cases:
+- expected_values:
+    PRIUS_HVBAT_T_1_5018: 68
+    PRIUS_HVBAT_T_2_RAW_5018: 71
+    PRIUS_HVBAT_T_3_5018: 75
+  response: |-
+    7DA1009625018465047
+    7DA21A04A3800000000
+- expected_values:
+    PRIUS_HVBAT_T_1_5018: 57.584
+    PRIUS_HVBAT_T_2_RAW_5018: 1
+    PRIUS_HVBAT_T_3_5018: 54
+  response: |-
+    7DA1009625018408001
+    7DA21803E8000000000

@@ -1,0 +1,12 @@
+# Synthetic decoder checks only. Vehicle support is unverified.
+command_id: 7D2.7DA.2238BF|f=2016-2022
+test_cases:
+- expected_values:
+    PRIUS_AUX_I_38BF: -125
+  response: 7DA056238BF0000
+- expected_values:
+    PRIUS_AUX_I_38BF: 0.02098
+  response: 7DA056238BF8000
+- expected_values:
+    PRIUS_AUX_I_38BF: 0.01717
+  response: 7DA056238BF7FFF

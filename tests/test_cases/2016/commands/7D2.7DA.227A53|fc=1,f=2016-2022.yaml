@@ -1,0 +1,15 @@
+# Synthetic decoder checks only. Vehicle support is unverified.
+command_id: 7D2.7DA.227A53|fc=1,f=2016-2022
+test_cases:
+- expected_values:
+    PRIUS_HVBAT_V_7A53: 207.1875
+    PRIUS_HVBAT_I_7A53: -1
+  response: |-
+    7DA1009627A53112234
+    7DA21AAFFF600000000
+- expected_values:
+    PRIUS_HVBAT_V_7A53: 255
+    PRIUS_HVBAT_I_7A53: 25
+  response: |-
+    7DA1009627A53334440
+    7DA215500FA00000000

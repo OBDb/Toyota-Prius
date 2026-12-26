@@ -1,0 +1,9 @@
+# Synthetic decoder checks only. Vehicle support is unverified.
+command_id: 7C4.7CC.21EB|f=2016-2022
+test_cases:
+- expected_values:
+    PRIUS_GLASS_T_21EB: 32.024
+  response: 7CC0461EB8000
+- expected_values:
+    PRIUS_GLASS_T_21EB: 67.88
+  response: 7CC0461EB87C8

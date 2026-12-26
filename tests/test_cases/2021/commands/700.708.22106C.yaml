@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     PRIUS_DIST_SINCE_BAT_DISC: 26843
   response: 7080562106C68DB
+- expected_values:
+    PRIUS_DIST_SINCE_BAT_DISC: 27528
+  response: 7080562106C6B88

@@ -16,15 +16,15 @@ test_cases:
     74F1009621F9A060032
     74F21C0001900000000
 - expected_values:
+    PRIUS_HYBRID_BAT_CURRENT: 6540.5
+  response: |-
+    74F1009621F9A060033
+    74F2140FF7D00000000
+- expected_values:
     PRIUS_HYBRID_BAT_CURRENT: 3.1
   response: |-
     74F1009621F9A060033
     74F2180001F00000000
-- expected_values:
-    PRIUS_HYBRID_BAT_CURRENT: 6512.1
-  response: |-
-    74F1009621F9A060033
-    74F2180FE6100000000
 - expected_values:
     PRIUS_HYBRID_BAT_CURRENT: 6546.4
   response: |-

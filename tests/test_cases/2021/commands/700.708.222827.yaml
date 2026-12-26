@@ -4,5 +4,5 @@ test_cases:
     PRIUS_ELECTRIC_WATER_PUMP: 0
   response: '7080462282700'
 - expected_values:
-    PRIUS_ELECTRIC_WATER_PUMP: 2920
-  response: '7080462282749'
+    PRIUS_ELECTRIC_WATER_PUMP: 3600
+  response: 708046228275A

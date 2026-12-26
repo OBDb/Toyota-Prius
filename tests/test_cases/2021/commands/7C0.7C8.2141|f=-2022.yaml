@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     PRIUS_OIL_CHANGE_ODO: 2574.9504
   response: 7C803614110
+- expected_values:
+    PRIUS_OIL_CHANGE_ODO: 3218.688
+  response: 7C803614114

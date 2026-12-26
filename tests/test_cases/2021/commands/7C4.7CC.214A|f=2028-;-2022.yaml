@@ -7,5 +7,5 @@ test_cases:
     PRIUS_COMP_TGT_SPD: 1018
   response: 7CC04614A03FA
 - expected_values:
-    PRIUS_COMP_TGT_SPD: 2371
-  response: 7CC04614A0943
+    PRIUS_COMP_TGT_SPD: 2363
+  response: 7CC04614A093B

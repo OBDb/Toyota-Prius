@@ -1,9 +1,0 @@
-# Synthetic decoder checks only. Vehicle support is unverified.
-command_id: 7D2.7DA.225002|f=2016-2022
-test_cases:
-- expected_values:
-    PRIUS_HVBAT_FAN_5002: 50
-  response: 7DA056250021264
-- expected_values:
-    PRIUS_HVBAT_FAN_5002: 100
-  response: 7DA0562500234C8

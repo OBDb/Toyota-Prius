@@ -888,9 +888,9 @@
   "signals": [
     {"id": "PRIUS_REVERSE_BEEP", "path": "Seatbelts", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "onoff" }, "name": "Reverse beep"}
   ]},
-{ "hdr": "7C0", "rax": "7C8", "dbg": true, "cmd": {"21": "E0"}, "freq": 60, "filter": { "from": 2016, "to": 2022 },
+{ "hdr": "7C0", "rax": "7C8", "dbg": true, "cmd": {"21": "E0"}, "freq": 1, "filter": { "from": 2016, "to": 2022 },
   "signals": [
-    {"id": "PRIUS_FUEL_VOL_21E0", "path": "Fuel", "fmt": { "len": 8, "max": 33.7, "mul": 337, "div": 2550, "unit": "gallons" }, "name": "Fuel volume estimate (test)"}
+    {"id": "PRIUS_FUEL_VOL", "path": "Fuel", "fmt": { "len": 8, "max": 127.5, "div": 2, "unit": "liters" }, "name": "Fuel remaining", "suggestedMetric": "fuelTankLevel"}
   ]},
 { "hdr": "7C0", "rax": "7C8", "cmd": {"22": "1021"}, "freq": 1, "filter": { "to": 2009, "from": 2023 }, "dbgfilter": { "from": 2027 },
   "signals": [
@@ -963,9 +963,9 @@
   "signals": [
     {"id": "PRIUS_REGULATOR_P", "path": "Engine", "fmt": { "len": 8, "max": 3294, "min": -456.68, "mul": 375105, "div": 25500, "add": -456.68, "unit": "kilopascal" }, "name": "Regulator pressure"}
   ]},
-{ "hdr": "7C4", "rax": "7CC", "dbg": true, "cmd": {"21": "A0"}, "freq": 30, "filter": { "from": 2016, "to": 2022 },
+{ "hdr": "7C4", "rax": "7CC", "dbg": true, "cmd": {"21": "A0"}, "freq": 5, "filter": { "from": 2016, "to": 2022 },
   "signals": [
-    {"id": "PRIUS_CABIN_T_21A0", "path": "Climate", "fmt": { "len": 8, "max": 135.05, "min": 20.3, "mul": 9, "div": 20, "add": 20.3, "unit": "fahrenheit" }, "name": "Cabin temperature (test)"}
+    {"id": "PRIUS_CABIN_T_V2", "path": "Climate", "fmt": { "len": 8, "max": 57.25, "min": -6.5, "div": 4, "add": -6.5, "unit": "celsius" }, "name": "Cabin temperature"}
   ]},
 { "hdr": "7C4", "rax": "7CC", "cmd": {"21": "AF"}, "freq": 5, "dbgfilter": { "to": 2015, "from": 2017 },
   "signals": [
@@ -975,9 +975,9 @@
   "signals": [
     {"id": "PRIUS_GLASS_HUMIDITY", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 20, "div": 13107, "unit": "percent" }, "name": "Glass humidity"}
   ]},
-{ "hdr": "7C4", "rax": "7CC", "dbg": true, "cmd": {"21": "EB"}, "freq": 30, "filter": { "from": 2016, "to": 2022 },
+{ "hdr": "7C4", "rax": "7CC", "dbg": true, "cmd": {"21": "EB"}, "freq": 5, "filter": { "from": 2016, "to": 2022 },
   "signals": [
-    {"id": "PRIUS_GLASS_T_21EB", "path": "Climate", "fmt": { "len": 16, "max": 621.83, "min": -557.8, "mul": 9, "div": 500, "add": -557.8, "unit": "fahrenheit" }, "name": "Glass temperature (test)"}
+    {"id": "PRIUS_GLASS_T_V2", "path": "Climate", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "add": -327.68, "unit": "celsius" }, "name": "Glass temperature"}
   ]},
 { "hdr": "7D0", "rax": "7D8", "cmd": {"21": "62"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2015, 2018, 2019], "from": 2023 },
   "signals": [
@@ -1000,9 +1000,9 @@
   "signals": [
     {"id": "PRIUS_AUX_BAT_V", "path": "Battery", "fmt": { "len": 16, "max": 79.95, "mul": 61, "div": 50000, "unit": "volts" }, "name": "Aux battery voltage"}
   ]},
-{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "1004"}, "freq": 30, "filter": { "from": 2016, "to": 2022 },
+{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "1004"}, "freq": 5, "filter": { "from": 2016, "to": 2022 },
   "signals": [
-    {"id": "PRIUS_TRANSAXLE_OIL_T_1004", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transaxle oil temperature (test)"}
+    {"id": "PRIUS_TRANSAXLE_OIL_T_V2", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transaxle oil temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7D2", "rax": "7DA", "cmd": {"22": "1039"}, "freq": 0.25, "filter": { "from": 2016 }, "dbgfilter": { "years": [2017, 2018, 2019, 2022, 2023], "from": 2026 },
   "signals": [
@@ -1042,9 +1042,9 @@
   "signals": [
     {"id": "PRIUS_12V_BAT_V_BEFORE_SMR", "path": "Battery", "fmt": { "len": 8, "max": 11.56, "mul": 61, "div": 50000, "add": 11.25, "unit": "volts" }, "name": "12V battery voltage before system main relay"}
   ]},
-{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "1093"}, "freq": 30, "filter": { "from": 2016, "to": 2022 },
+{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "1093"}, "freq": 5, "filter": { "from": 2016, "to": 2022 },
   "signals": [
-    {"id": "PRIUS_INV_COOLANT_T_1093", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "MG2 inverter coolant temperature (test)"}
+    {"id": "PRIUS_MOTOR_INVRT_COOLANT_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Motor inverter coolant temperature"}
   ]},
 { "hdr": "7D2", "rax": "7DA", "cmd": {"22": "10A1"}, "freq": 0.25, "filter": { "from": 2016 }, "dbgfilter": { "years": [2018, 2019], "from": 2027 },
   "signals": [
@@ -1082,10 +1082,10 @@
     {"id": "PRIUS_GEN_INVERTER_T_AFTER_ON", "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Generator inverter temperature after ignition on"},
     {"id": "PRIUS_MAX_GEN_INVERTER_T",      "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Maximum generator inverter temperature"}
   ]},
-{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "10AB"}, "freq": 30, "filter": { "from": 2016, "to": 2022 },
+{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "10AB"}, "freq": 5, "filter": { "from": 2016, "to": 2022 },
   "signals": [
-    {"id": "PRIUS_BOOST_UPPER_T_10AB", "path": "Engine", "fmt": {          "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Boost converter temperature, upper (test)"},
-    {"id": "PRIUS_BOOST_LOWER_T_10AB", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Boost converter temperature, lower (test)"}
+    {"id": "PRIUS_BOOST_CONV_T_HI_V2", "path": "Engine", "fmt": {          "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Boost converter temperature, upper"},
+    {"id": "PRIUS_BOOST_CONV_T_LO_V2", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Boost converter temperature, lower"}
   ]},
 { "hdr": "7D2", "rax": "7DA", "cmd": {"22": "10B0"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "years": [2017, 2018, 2019, 2022, 2023], "from": 2026 },
   "signals": [
@@ -1096,17 +1096,17 @@
   "signals": [
     {"id": "PRIUS_INVRT_COOLANT_T", "path": "Engine", "fmt": { "len": 8, "max": 100, "add": -40, "unit": "celsius" }, "name": "Inverter coolant temperature"}
   ]},
-{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "10C1"}, "freq": 30, "filter": { "from": 2016, "to": 2022 },
+{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "10C1"}, "freq": 5, "filter": { "from": 2016, "to": 2022 },
   "signals": [
-    {"id": "PRIUS_MG1_INV_T_10C1", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Generator inverter temperature (test)"}
+    {"id": "PRIUS_GEN_INVERTER_T_V2", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Generator inverter temperature"}
   ]},
-{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "10CE"}, "freq": 30, "filter": { "from": 2016, "to": 2022 },
+{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "10CE"}, "freq": 1, "filter": { "from": 2016, "to": 2022 },
   "signals": [
-    {"id": "PRIUS_AC_PWR_RAW_10CE", "path": "Climate", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "A/C power index, raw (test)"}
+    {"id": "PRIUS_AC_PWR_RAW", "path": "Climate", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Air conditioning power index"}
   ]},
-{ "hdr": "7D2", "rax": "7DA", "fcm1": true, "dbg": true, "cmd": {"22": "10D2"}, "freq": 30, "filter": { "from": 2016, "to": 2022 },
+{ "hdr": "7D2", "rax": "7DA", "fcm1": true, "dbg": true, "cmd": {"22": "10D2"}, "freq": 5, "filter": { "from": 2016, "to": 2022 },
   "signals": [
-    {"id": "PRIUS_MG1_T_10D2", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Generator temperature (test)"}
+    {"id": "PRIUS_GEN_T", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Generator temperature"}
   ]},
 { "hdr": "7D2", "rax": "7DA", "cmd": {"22": "1112"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2023, "from": 2026 },
   "signals": [
@@ -1196,28 +1196,28 @@
     {"id": "PRIUS_HVBAT_V", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 1023,                   "mul": 156.25, "div": 10000,               "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"},
     {"id": "PRIUS_HVBAT_C", "path": "Battery", "fmt": {"bix": 32, "len": 16, "max": 3276.7, "min": -3276.8,                "div": 10,    "sign": true, "unit": "amps"  }, "name": "HV battery current"}
   ]},
-{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "38BF"}, "freq": 30, "filter": { "from": 2016, "to": 2022 },
+{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "38BF"}, "freq": 1, "filter": { "from": 2016, "to": 2022 },
   "signals": [
-    {"id": "PRIUS_AUX_I_38BF", "path": "Battery", "fmt": { "len": 16, "max": 125.0381533766, "min": -125, "mul": 10, "div": 2621, "add": -125, "unit": "amps" }, "name": "Auxiliary battery current estimate (test)"}
+    {"id": "PRIUS_AUX_BAT_I", "path": "Battery", "fmt": { "len": 16, "max": 124.99, "min": -125, "mul": 125, "div": 32768, "add": -125, "unit": "amps" }, "name": "Auxiliary battery current"}
   ]},
-{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "5002"}, "freq": 30, "filter": { "from": 2016, "to": 2022 },
+{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "5002"}, "freq": 1, "filter": { "from": 2016, "to": 2022 },
   "signals": [
-    {"id": "PRIUS_HVBAT_FAN_5002", "path": "Battery", "fmt": {"bix": 8, "len": 8, "max": 127.5, "div": 2, "nullmax": 100.5, "unit": "percent" }, "name": "HV battery fan 1 duty (test)"}
+    {"id": "PRIUS_HVBAT_FAN_1", "path": "Battery", "fmt": {"bix": 8, "len": 8, "max": 127.5, "div": 2, "nullmax": 100.5, "unit": "percent" }, "name": "Hybrid battery fan 1 duty"}
   ]},
-{ "hdr": "7D2", "rax": "7DA", "fcm1": true, "dbg": true, "cmd": {"22": "5018"}, "freq": 30, "filter": { "from": 2016, "to": 2022 },
+{ "hdr": "7D2", "rax": "7DA", "fcm1": true, "dbg": true, "cmd": {"22": "5018"}, "freq": 5, "filter": { "from": 2016, "to": 2022 },
   "signals": [
-    {"id": "PRIUS_HVBAT_T_1_5018",     "path": "Battery", "fmt": {           "len": 16, "max": 400.745, "min": -58, "mul": 7, "div": 1000, "add": -58, "unit": "fahrenheit" }, "name": "HV battery temperature 1 (test)"},
-    {"id": "PRIUS_HVBAT_T_2_RAW_5018", "path": "Battery", "fmt": {"bix": 16, "len": 8,  "max": 255,                                                    "unit": "scalar"     }, "name": "HV battery temperature 2, sample byte (test)"},
-    {"id": "PRIUS_HVBAT_T_3_5018",     "path": "Battery", "fmt": {"bix": 32, "len": 16, "max": 400.745, "min": -58, "mul": 7, "div": 1000, "add": -58, "unit": "fahrenheit" }, "name": "HV battery temperature 3 (test)"}
+    {"id": "PRIUS_HVBAT_T_1_V2", "path": "Battery", "fmt": {           "len": 16, "max": 205.99, "min": -50, "div": 256, "add": -50, "unit": "celsius" }, "name": "Hybrid battery temperature 1"},
+    {"id": "PRIUS_HVBAT_T_2_V2", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 205.99, "min": -50, "div": 256, "add": -50, "unit": "celsius" }, "name": "Hybrid battery temperature 2"},
+    {"id": "PRIUS_HVBAT_T_3_V2", "path": "Battery", "fmt": {"bix": 32, "len": 16, "max": 205.99, "min": -50, "div": 256, "add": -50, "unit": "celsius" }, "name": "Hybrid battery temperature 3"}
   ]},
-{ "hdr": "7D2", "rax": "7DA", "fcm1": true, "dbg": true, "cmd": {"22": "7A53"}, "freq": 30, "filter": { "from": 2016, "to": 2022 },
+{ "hdr": "7D2", "rax": "7DA", "fcm1": true, "dbg": true, "cmd": {"22": "7A53"}, "freq": 1, "filter": { "from": 2016, "to": 2022 },
   "signals": [
-    {"id": "PRIUS_HVBAT_V_7A53", "path": "Battery", "fmt": {"bix": 16, "len": 8,  "max": 1016.015625,                 "mul": 255, "div": 64,               "unit": "volts" }, "name": "HV battery voltage estimate (test)"},
-    {"id": "PRIUS_HVBAT_I_7A53", "path": "Battery", "fmt": {"bix": 32, "len": 16, "max": 3276.7,      "min": -3276.8,             "div": 10, "sign": true, "unit": "amps"  }, "name": "HV battery current estimate (test)"}
+    {"id": "PRIUS_HVBAT_V_V2", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 1023,                   "div": 64,               "unit": "volts" }, "name": "Hybrid battery voltage", "suggestedMetric": "tractionBatteryVoltage"},
+    {"id": "PRIUS_HVBAT_C_V2", "path": "Battery", "fmt": {"bix": 32, "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "amps"  }, "name": "Hybrid battery current"}
   ]},
-{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "7A76"}, "freq": 30, "filter": { "from": 2016, "to": 2022 },
+{ "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "7A76"}, "freq": 1, "filter": { "from": 2016, "to": 2022 },
   "signals": [
-    {"id": "PRIUS_HVBAT_SOC_7A76", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "HV battery charge (test)"}
+    {"id": "PRIUS_HVBAT_SOC_V2", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Hybrid battery state of charge", "suggestedMetric": "stateOfCharge"}
   ]},
 { "hdr": "7D2", "rax": "7DA", "dbg": true, "cmd": {"22": "F19A"}, "freq": 5, "filter": { "from": 2016 },
   "signals": [
@@ -1675,19 +1675,19 @@
     {"id": "PRIUS_INV_PUMP_RPM",  "path": "Engine", "fmt": {"bix": 8,  "len": 16, "max": 65535,                         "unit": "rpm"     }, "name": "Inverter coolant pump speed"},
     {"id": "PRIUS_INV_COOLANT_T", "path": "Engine", "fmt": {"bix": 24, "len": 8,  "max": 215,   "min": -40, "add": -40, "unit": "celsius" }, "name": "Inverter coolant temperature"}
   ]},
-{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"21": "78"}, "freq": 30, "filter": { "years": [2010] },
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"21": "78"}, "freq": 1, "filter": { "from": 2010, "to": 2015 },
   "signals": [
-    {"id": "PRIUS_MG1_INV_SHUTDOWN_BIT", "path": "Control", "fmt": {          "len": 1, "max": 1, "unit": "scalar" }, "name": "MG1_INV shutdown indication bit (test)"},
-    {"id": "PRIUS_MG1_INV_FAIL_BIT",     "path": "Control", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "scalar" }, "name": "MG1_INV failure indication bit (test)"},
-    {"id": "PRIUS_MG2_INV_SHUTDOWN_BIT", "path": "Control", "fmt": {"bix": 8, "len": 1, "max": 1, "unit": "scalar" }, "name": "MG2_INV shutdown indication bit (test)"},
-    {"id": "PRIUS_MG2_INV_FAIL_BIT",     "path": "Control", "fmt": {"bix": 9, "len": 1, "max": 1, "unit": "scalar" }, "name": "MG2_INV failure indication bit (test)"}
+    {"id": "PRIUS_MG1_INV_SHUTDOWN", "path": "Control", "fmt": {          "len": 1, "max": 1, "unit": "offon" }, "name": "Motor generator 1 inverter shutdown"},
+    {"id": "PRIUS_MG1_INV_FAIL",     "path": "Control", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "offon" }, "name": "Motor generator 1 inverter failure"},
+    {"id": "PRIUS_MG2_INV_SHUTDOWN", "path": "Control", "fmt": {"bix": 8, "len": 1, "max": 1, "unit": "offon" }, "name": "Motor generator 2 inverter shutdown"},
+    {"id": "PRIUS_MG2_INV_FAIL",     "path": "Control", "fmt": {"bix": 9, "len": 1, "max": 1, "unit": "offon" }, "name": "Motor generator 2 inverter failure"}
   ]},
-{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"21": "79"}, "freq": 30, "filter": { "years": [2010] },
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"21": "79"}, "freq": 1, "filter": { "from": 2010, "to": 2015 },
   "signals": [
-    {"id": "PRIUS_DCDC_DUTY_G3",      "path": "Battery", "fmt": {           "len": 16, "max": 399.9, "mul": 3999, "div": 655350, "nullmax": 100.001, "unit": "percent" }, "name": "DC/DC target duty (test)"},
-    {"id": "PRIUS_PUMP_DUTY_RAW",     "path": "Control", "fmt": {"bix": 16, "len": 8,  "max": 255,                                                   "unit": "scalar"  }, "name": "Pump duty byte, raw (test)"},
-    {"id": "PRIUS_DCDC_SHUTDOWN_BIT", "path": "Control", "fmt": {"bix": 24, "len": 1,  "max": 1,                                                     "unit": "scalar"  }, "name": "DCDC shutdown indication bit (test)"},
-    {"id": "PRIUS_DCDC_FAIL_BIT",     "path": "Control", "fmt": {"bix": 25, "len": 1,  "max": 1,                                                     "unit": "scalar"  }, "name": "DCDC failure indication bit (test)"}
+    {"id": "PRIUS_DCDC_DUTY",     "path": "Battery", "fmt": {           "len": 16, "max": 399,  "mul": 1333, "div": 218450, "unit": "percent" }, "name": "Low voltage converter target duty"},
+    {"id": "PRIUS_PUMP_DUTY",     "path": "Control", "fmt": {"bix": 16, "len": 8,  "max": 1593, "mul": 25,   "div": 4,      "unit": "percent" }, "name": "Water pump duty"},
+    {"id": "PRIUS_DCDC_SHUTDOWN", "path": "Control", "fmt": {"bix": 24, "len": 1,  "max": 1,                                "unit": "offon"   }, "name": "Low voltage converter shutdown"},
+    {"id": "PRIUS_DCDC_FAIL",     "path": "Control", "fmt": {"bix": 25, "len": 1,  "max": 1,                                "unit": "offon"   }, "name": "Low voltage converter failure"}
   ]},
 { "hdr": "7E2", "rax": "7EA", "cmd": {"21": "7D"}, "freq": 0.25, "filter": { "from": 2010, "to": 2015 }, "dbgfilter": { "years": [2012], "from": 2015 },
   "signals": [
@@ -1723,15 +1723,15 @@
   ]},
 { "hdr": "7E2", "rax": "7EA", "cmd": {"21": "92"}, "freq": 3600, "filter": { "from": 2010, "to": 2015 }, "dbgfilter": { "years": [2012], "from": 2015 },
   "signals": [
-    {"id": "PRIUS_HVBAT_BLOCK_V_MIN_G3",    "path": "Battery.Cells", "fmt": {            "len": 16, "max": 79.99, "mul": 79.99, "div": 65535, "unit": "volts"  }, "name": "HV battery block voltage, minimum"},
-    {"id": "PRIUS_HVBAT_WEAKEST_BLOCK",     "path": "Battery",       "fmt": {"bix": 16,  "len": 8,  "max": 255,                               "unit": "scalar" }, "name": "HV battery weakest block"},
-    {"id": "PRIUS_HVBAT_BLOCK_V_MAX_G3",    "path": "Battery.Cells", "fmt": {"bix": 24,  "len": 16, "max": 79.99, "mul": 79.99, "div": 65535, "unit": "volts"  }, "name": "HV battery block voltage, maximum"},
-    {"id": "PRIUS_HVBAT_BLOCK_V_MAX_NO_G3", "path": "Battery",       "fmt": {"bix": 40,  "len": 8,  "max": 255,                               "unit": "scalar" }, "name": "HV battery maximum voltage block, raw index"},
-    {"id": "PRIUS_HVBAT_BLOCKS_G3",         "path": "Battery",       "fmt": {"bix": 48,  "len": 8,  "max": 255,                               "unit": "scalar" }, "name": "HV battery block count"},
-    {"id": "PRIUS_HVBAT_LOW_COUNT",         "path": "Battery",       "fmt": {"bix": 56,  "len": 16, "max": 65535,                             "unit": "scalar" }, "name": "HV battery low-charge counter"},
-    {"id": "PRIUS_HVBAT_DC_INHIBIT_COUNT",  "path": "Battery",       "fmt": {"bix": 72,  "len": 16, "max": 65535,                             "unit": "scalar" }, "name": "HV battery DC inhibit counter"},
-    {"id": "PRIUS_HVBAT_HIGH_COUNT",        "path": "Battery",       "fmt": {"bix": 88,  "len": 16, "max": 65535,                             "unit": "scalar" }, "name": "HV battery high-charge counter"},
-    {"id": "PRIUS_HVBAT_HOT_COUNT",         "path": "Battery",       "fmt": {"bix": 104, "len": 16, "max": 65535,                             "unit": "scalar" }, "name": "HV battery over-temperature counter"}
+    {"id": "PRIUS_HVBAT_BLOCK_V_MIN_G3",   "path": "Battery.Cells", "fmt": {            "len": 16, "max": 79.99, "mul": 79.99, "div": 65535, "unit": "volts"  }, "name": "HV battery block voltage, minimum"},
+    {"id": "PRIUS_HVBAT_WEAKEST_BLOCK",    "path": "Battery",       "fmt": {"bix": 16,  "len": 8,  "max": 255,                               "unit": "scalar" }, "name": "HV battery weakest block"},
+    {"id": "PRIUS_HVBAT_BLOCK_V_MAX_G3",   "path": "Battery.Cells", "fmt": {"bix": 24,  "len": 16, "max": 79.99, "mul": 79.99, "div": 65535, "unit": "volts"  }, "name": "HV battery block voltage, maximum"},
+    {"id": "PRIUS_HVBAT_STRONGEST_BLOCK",  "path": "Battery",       "fmt": {"bix": 40,  "len": 8,  "max": 255,                               "unit": "scalar" }, "name": "HV battery strongest block"},
+    {"id": "PRIUS_HVBAT_BLOCKS_G3",        "path": "Battery",       "fmt": {"bix": 48,  "len": 8,  "max": 255,                               "unit": "scalar" }, "name": "HV battery block count"},
+    {"id": "PRIUS_HVBAT_LOW_COUNT",        "path": "Battery",       "fmt": {"bix": 56,  "len": 16, "max": 65535,                             "unit": "scalar" }, "name": "HV battery low-charge counter"},
+    {"id": "PRIUS_HVBAT_DC_INHIBIT_COUNT", "path": "Battery",       "fmt": {"bix": 72,  "len": 16, "max": 65535,                             "unit": "scalar" }, "name": "HV battery DC inhibit counter"},
+    {"id": "PRIUS_HVBAT_HIGH_COUNT",       "path": "Battery",       "fmt": {"bix": 88,  "len": 16, "max": 65535,                             "unit": "scalar" }, "name": "HV battery high-charge counter"},
+    {"id": "PRIUS_HVBAT_HOT_COUNT",        "path": "Battery",       "fmt": {"bix": 104, "len": 16, "max": 65535,                             "unit": "scalar" }, "name": "HV battery over-temperature counter"}
   ]},
 { "hdr": "7E2", "rax": "7EA", "cmd": {"21": "95"}, "freq": 3600, "filter": { "from": 2010, "to": 2015 }, "dbgfilter": { "years": [2012], "from": 2015 },
   "signals": [
@@ -1752,12 +1752,12 @@
   ]},
 { "hdr": "7E2", "rax": "7EA", "cmd": {"21": "98"}, "freq": 1, "filter": { "from": 2010, "to": 2015 }, "dbgfilter": { "years": [2012], "from": 2015 },
   "signals": [
-    {"id": "PRIUS_HVBAT_I_G3",            "path": "Battery", "fmt": {           "len": 16, "max": 327.67, "min": -327.68, "div": 100, "add": -327.68,                   "unit": "amps"      }, "name": "HV battery current",                   "suggestedMetric": "tractionBatteryCurrent"},
-    {"id": "PRIUS_HVBAT_DISCHARGE_LIMIT", "path": "Battery", "fmt": {"bix": 16, "len": 8,  "max": 63.5,   "min": -64,     "div": 2,   "add": -64,                       "unit": "kilowatts" }, "name": "HV battery discharge power limit"},
-    {"id": "PRIUS_HVBAT_CHARGE_LIMIT",    "path": "Battery", "fmt": {"bix": 24, "len": 8,  "max": 63.5,   "min": -64,     "div": 2,   "add": -64,                       "unit": "kilowatts" }, "name": "HV battery charge power limit"},
-    {"id": "PRIUS_HVBAT_SOC_IG_ON_G3",    "path": "Battery", "fmt": {"bix": 40, "len": 8,  "max": 127.5,                  "div": 2,                   "nullmax": 100.5, "unit": "percent"   }, "name": "HV battery charge, ignition estimate"},
-    {"id": "PRIUS_HVBAT_SOC_MAX_G3",      "path": "Battery", "fmt": {"bix": 48, "len": 8,  "max": 127.5,                  "div": 2,                   "nullmax": 100.5, "unit": "percent"   }, "name": "HV battery charge, maximum"},
-    {"id": "PRIUS_HVBAT_SOC_MIN_G3",      "path": "Battery", "fmt": {"bix": 56, "len": 8,  "max": 127.5,                  "div": 2,                   "nullmax": 100.5, "unit": "percent"   }, "name": "HV battery charge, minimum"}
+    {"id": "PRIUS_HVBAT_I_G3",            "path": "Battery", "fmt": {           "len": 16, "max": 327.67, "min": -327.68, "div": 100, "add": -327.68,               "unit": "amps"      }, "name": "HV battery current",               "suggestedMetric": "tractionBatteryCurrent"},
+    {"id": "PRIUS_HVBAT_DISCHARGE_LIMIT", "path": "Battery", "fmt": {"bix": 16, "len": 8,  "max": 63.5,   "min": -64,     "div": 2,   "add": -64,                   "unit": "kilowatts" }, "name": "HV battery discharge power limit"},
+    {"id": "PRIUS_HVBAT_CHARGE_LIMIT",    "path": "Battery", "fmt": {"bix": 24, "len": 8,  "max": 63.5,   "min": -64,     "div": 2,   "add": -64,                   "unit": "kilowatts" }, "name": "HV battery charge power limit"},
+    {"id": "PRIUS_HVBAT_SOC_IG_ON_G3",    "path": "Battery", "fmt": {"bix": 40, "len": 8,  "max": 100,                    "div": 2,                   "nullmin": 0, "unit": "percent"   }, "name": "HV battery charge at ignition on"},
+    {"id": "PRIUS_HVBAT_SOC_MAX_G3",      "path": "Battery", "fmt": {"bix": 48, "len": 8,  "max": 100,                    "div": 2,                   "nullmin": 0, "unit": "percent"   }, "name": "HV battery charge, maximum"},
+    {"id": "PRIUS_HVBAT_SOC_MIN_G3",      "path": "Battery", "fmt": {"bix": 56, "len": 8,  "max": 100,                    "div": 2,                   "nullmin": 0, "unit": "percent"   }, "name": "HV battery charge, minimum"}
   ]},
 { "hdr": "7E2", "rax": "7EA", "cmd": {"21": "9B"}, "freq": 0.25, "filter": { "from": 2010, "to": 2015 }, "dbgfilter": { "years": [2012], "from": 2015 },
   "signals": [
@@ -1840,13 +1840,9 @@
     {"id": "PRIUS_STOP_SW2_SUB",    "path": "Control",      "fmt": {"bix": 30, "len": 1, "max": 1,                  "unit": "offon"             }, "name": "Stop light switch 2, sub processor"},
     {"id": "PRIUS_STOP_SW1_SUB",    "path": "Control",      "fmt": {"bix": 31, "len": 1, "max": 1,                  "unit": "offon"             }, "name": "Stop light switch 1, sub processor"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"21": "11"}, "freq": 30, "filter": { "years": [2006] },
+{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"21": "1F"}, "freq": 30, "filter": { "from": 2004, "to": 2009 },
   "signals": [
-    {"id": "PRIUS_BAT_ECU_11_RAW", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Battery ECU channel 11, raw (test)"}
-  ]},
-{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"21": "1F"}, "freq": 30, "filter": { "years": [2006] },
-  "signals": [
-    {"id": "PRIUS_BAT_ECU_ENG_ON", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "seconds" }, "name": "Engine on time since power up (test)"}
+    {"id": "PRIUS_ENG_ON_TIME", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "seconds" }, "name": "Engine on time since power up"}
   ]},
 { "hdr": "7E3", "rax": "7EB", "cmd": {"21": "CE"}, "freq": 1, "filter": { "from": 2004, "to": 2009 }, "dbgfilter": { "to": 2008 },
   "signals": [

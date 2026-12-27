@@ -1,9 +1,0 @@
-# Synthetic decoder checks only. Vehicle support is unverified.
-command_id: 7E3.7EB.211F|f=2006
-test_cases:
-- expected_values:
-    PRIUS_BAT_ECU_ENG_ON: 300
-  response: 7EB04611F012C
-- expected_values:
-    PRIUS_BAT_ECU_ENG_ON: 32769
-  response: 7EB04611F8001

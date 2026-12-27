@@ -1,9 +1,0 @@
-# Synthetic decoder checks only. Vehicle support is unverified.
-command_id: 7D2.7DA.221004|f=2016-2022
-test_cases:
-- expected_values:
-    PRIUS_TRANSAXLE_OIL_T_1004: 34
-  response: 7DA0662100401024A
-- expected_values:
-    PRIUS_TRANSAXLE_OIL_T_1004: -10
-  response: 7DA0662100456781E

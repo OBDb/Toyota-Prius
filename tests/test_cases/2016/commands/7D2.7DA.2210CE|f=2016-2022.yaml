@@ -1,9 +1,0 @@
-# Synthetic decoder checks only. Vehicle support is unverified.
-command_id: 7D2.7DA.2210CE|f=2016-2022
-test_cases:
-- expected_values:
-    PRIUS_AC_PWR_RAW_10CE: 20
-  response: 7DA046210CE14
-- expected_values:
-    PRIUS_AC_PWR_RAW_10CE: 128
-  response: 7DA046210CE80

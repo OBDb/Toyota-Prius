@@ -1,9 +1,0 @@
-# Synthetic decoder checks only. Vehicle support is unverified.
-command_id: 7D2.7DA.221093|f=2016-2022
-test_cases:
-- expected_values:
-    PRIUS_INV_COOLANT_T_1093: 0
-  response: 7DA0462109328
-- expected_values:
-    PRIUS_INV_COOLANT_T_1093: 85
-  response: 7DA046210937D

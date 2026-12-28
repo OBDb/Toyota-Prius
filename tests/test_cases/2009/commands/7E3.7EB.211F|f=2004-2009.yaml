@@ -1,0 +1,14 @@
+command_id: 7E3.7EB.211F|f=2004-2009
+test_cases:
+- expected_values:
+    PRIUS_ENG_ON_TIME: 86
+  response: 7EB04611F0056
+- expected_values:
+    PRIUS_ENG_ON_TIME: 775
+  response: 7EB04611F0307
+- expected_values:
+    PRIUS_ENG_ON_TIME: 1015
+  response: 7EB04611F03F7
+- expected_values:
+    PRIUS_ENG_ON_TIME: 1045
+  response: 7EB04611F0415

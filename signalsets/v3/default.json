@@ -1840,7 +1840,7 @@
     {"id": "PRIUS_STOP_SW2_SUB",    "path": "Control",      "fmt": {"bix": 30, "len": 1, "max": 1,                  "unit": "offon"             }, "name": "Stop light switch 2, sub processor"},
     {"id": "PRIUS_STOP_SW1_SUB",    "path": "Control",      "fmt": {"bix": 31, "len": 1, "max": 1,                  "unit": "offon"             }, "name": "Stop light switch 1, sub processor"}
   ]},
-{ "hdr": "7E3", "rax": "7EB", "dbg": true, "cmd": {"21": "1F"}, "freq": 30, "filter": { "from": 2004, "to": 2009 },
+{ "hdr": "7E3", "rax": "7EB", "cmd": {"21": "1F"}, "freq": 30, "filter": { "from": 2004, "to": 2009 }, "dbgfilter": { "to": 2008 },
   "signals": [
     {"id": "PRIUS_ENG_ON_TIME", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "seconds" }, "name": "Engine on time since power up"}
   ]},

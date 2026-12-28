@@ -4,11 +4,11 @@ test_cases:
     PRIUS_HYBRID_BAT_IAT_1: 55.43948
   response: 74F0562180B3F68
 - expected_values:
+    PRIUS_HYBRID_BAT_IAT_1: 72.60356
+  response: 74F0562180B4900
+- expected_values:
     PRIUS_HYBRID_BAT_IAT_1: 76.12583
   response: 74F0562180B4AF8
-- expected_values:
-    PRIUS_HYBRID_BAT_IAT_1: 79.79486
-  response: 74F0562180B4D05
 - expected_values:
     PRIUS_HYBRID_BAT_IAT_1: 85.21105
   response: 74F0562180B500C

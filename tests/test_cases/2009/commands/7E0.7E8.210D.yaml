@@ -15,3 +15,9 @@ test_cases:
 - expected_values:
     PRIUS_VSS_21: 44
   response: 7E803610D2C
+- expected_values:
+    PRIUS_VSS_21: 82
+  response: 7E803610D52
+- expected_values:
+    PRIUS_VSS_21: 102
+  response: 7E803610D66

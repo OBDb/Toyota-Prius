@@ -1,0 +1,14 @@
+command_id: 7E2.7EA.2178|f=2010-2015
+test_cases:
+- expected_values:
+    PRIUS_MG1_INV_FAIL: 0
+    PRIUS_MG1_INV_SHUTDOWN: 0
+    PRIUS_MG2_INV_FAIL: 0
+    PRIUS_MG2_INV_SHUTDOWN: 0
+  response: 7EA0461780000
+- expected_values:
+    PRIUS_MG1_INV_FAIL: 0
+    PRIUS_MG1_INV_SHUTDOWN: 1
+    PRIUS_MG2_INV_FAIL: 0
+    PRIUS_MG2_INV_SHUTDOWN: 0
+  response: 7EA0461788000

@@ -1,0 +1,8 @@
+command_id: 7E2.7EA.2179|f=2010-2015
+test_cases:
+- expected_values:
+    PRIUS_DCDC_DUTY: 71.97407
+    PRIUS_DCDC_FAIL: 0
+    PRIUS_DCDC_SHUTDOWN: 0
+    PRIUS_PUMP_DUTY: 62.5
+  response: 7EA0661792E130A00

@@ -1,8 +1,8 @@
 command_id: 747.74F.22180B|f=2017-
 test_cases:
 - expected_values:
-    PRIUS_HYBRID_BAT_IAT_1: 55.43948
-  response: 74F0562180B3F68
+    PRIUS_HYBRID_BAT_IAT_1: 51.53982
+  response: 74F0562180B3D3A
 - expected_values:
     PRIUS_HYBRID_BAT_IAT_1: 72.60356
   response: 74F0562180B4900

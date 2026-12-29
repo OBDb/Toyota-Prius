@@ -10,10 +10,10 @@ test_cases:
     7582A10076130000000
     7582A21000000000000
 - expected_values:
-    PRIUS_TP_RR_V1: 2.34483
+    PRIUS_TP_RR_V1: 2.31034
   response: |-
     7582A10076130000000
-    7582A21A50000000000
+    7582A21A30000000000
 - expected_values:
     PRIUS_TP_RR_V1: 2.53448
   response: |-

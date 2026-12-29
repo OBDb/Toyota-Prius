@@ -1675,14 +1675,14 @@
     {"id": "PRIUS_INV_PUMP_RPM",  "path": "Engine", "fmt": {"bix": 8,  "len": 16, "max": 65535,                         "unit": "rpm"     }, "name": "Inverter coolant pump speed"},
     {"id": "PRIUS_INV_COOLANT_T", "path": "Engine", "fmt": {"bix": 24, "len": 8,  "max": 215,   "min": -40, "add": -40, "unit": "celsius" }, "name": "Inverter coolant temperature"}
   ]},
-{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"21": "78"}, "freq": 1, "filter": { "from": 2010, "to": 2015 },
+{ "hdr": "7E2", "rax": "7EA", "cmd": {"21": "78"}, "freq": 1, "filter": { "from": 2010, "to": 2015 }, "dbgfilter": { "to": 2013, "from": 2015 },
   "signals": [
     {"id": "PRIUS_MG1_INV_SHUTDOWN", "path": "Control", "fmt": {          "len": 1, "max": 1, "unit": "offon" }, "name": "Motor generator 1 inverter shutdown"},
     {"id": "PRIUS_MG1_INV_FAIL",     "path": "Control", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "offon" }, "name": "Motor generator 1 inverter failure"},
     {"id": "PRIUS_MG2_INV_SHUTDOWN", "path": "Control", "fmt": {"bix": 8, "len": 1, "max": 1, "unit": "offon" }, "name": "Motor generator 2 inverter shutdown"},
     {"id": "PRIUS_MG2_INV_FAIL",     "path": "Control", "fmt": {"bix": 9, "len": 1, "max": 1, "unit": "offon" }, "name": "Motor generator 2 inverter failure"}
   ]},
-{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"21": "79"}, "freq": 1, "filter": { "from": 2010, "to": 2015 },
+{ "hdr": "7E2", "rax": "7EA", "cmd": {"21": "79"}, "freq": 1, "filter": { "from": 2010, "to": 2015 }, "dbgfilter": { "to": 2013, "from": 2015 },
   "signals": [
     {"id": "PRIUS_DCDC_DUTY",     "path": "Battery", "fmt": {           "len": 16, "max": 399,  "mul": 1333, "div": 218450, "unit": "percent" }, "name": "Low voltage converter target duty"},
     {"id": "PRIUS_PUMP_DUTY",     "path": "Control", "fmt": {"bix": 16, "len": 8,  "max": 1593, "mul": 25,   "div": 4,      "unit": "percent" }, "name": "Water pump duty"},

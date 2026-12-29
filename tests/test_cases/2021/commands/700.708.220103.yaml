@@ -13,6 +13,6 @@ test_cases:
     PRIUS_ENG_ODO_UNIT: MI
   response: '7080762010302010300'
 - expected_values:
-    PRIUS_ENG_ODO_RAW: 66562
+    PRIUS_ENG_ODO_RAW: 66817
     PRIUS_ENG_ODO_UNIT: MI
-  response: '7080762010302010402'
+  response: '7080762010302010501'

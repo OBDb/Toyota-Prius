@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PRIUS_REVERSE_BEEP: 0
   response: 7C80361AC00
+- expected_values:
+    PRIUS_REVERSE_BEEP: 1
+  response: 7C80361AC40

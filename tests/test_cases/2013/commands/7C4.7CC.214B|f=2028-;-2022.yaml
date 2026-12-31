@@ -10,5 +10,8 @@ test_cases:
     PRIUS_EVAP_FIN_THERMISTOR: 3.2
   response: 7CC03614B5E
 - expected_values:
+    PRIUS_EVAP_FIN_THERMISTOR: 16.15
+  response: 7CC03614B83
+- expected_values:
     PRIUS_EVAP_FIN_THERMISTOR: 19.3
   response: 7CC03614B8C

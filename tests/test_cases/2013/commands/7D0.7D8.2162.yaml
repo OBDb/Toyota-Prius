@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     PRIUS_PARKING_BRAKE: 0
   response: 7D8046162012F
+- expected_values:
+    PRIUS_PARKING_BRAKE: 0
+  response: 7D8046162095B

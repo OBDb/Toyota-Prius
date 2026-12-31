@@ -4,6 +4,9 @@ test_cases:
     PRIUS_AAT_7C4: 13.45
   response: 7CC03612269
 - expected_values:
+    PRIUS_AAT_7C4: 17.65
+  response: 7CC03612275
+- expected_values:
     PRIUS_AAT_7C4: 37.95
   response: 7CC036122AF
 - expected_values:

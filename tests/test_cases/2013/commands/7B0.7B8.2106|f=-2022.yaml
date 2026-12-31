@@ -12,3 +12,7 @@ test_cases:
     PRIUS_YAW_1: 0
     PRIUS_YAW_2: 0
   response: 7B806610680808339
+- expected_values:
+    PRIUS_YAW_1: 1
+    PRIUS_YAW_2: 1
+  response: 7B80661068181803C

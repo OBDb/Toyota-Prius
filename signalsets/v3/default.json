@@ -1392,6 +1392,10 @@
   "signals": [
     {"id": "PRIUS_VALVEMATIC_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 639.9, "mul": 5, "div": 512, "unit": "degrees" }, "name": "Valvematic current angle"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "33"}, "freq": 30,
+  "signals": [
+    {"id": "PRIUS_2133_RAW", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw reply 2133, byte 1"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "37"}, "freq": 3600, "dbgfilter": { "to": 2009, "years": [2012], "from": 2015 },
   "signals": [
     {"id": "PRIUS_INITIAL_ECT",            "path": "Engine", "fmt": {            "len": 8,  "max": 119.3,  "min": -40,   "mul": 531,  "div": 850,   "add": -40,   "unit": "scalar"     }, "name": "Initial engine coolant temperature"},
